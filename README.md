@@ -6,8 +6,8 @@
 레거시 코드의 구조적 한계를 개선하고,
 현재의 기술 스택과 설계 기준에 맞게 재설계하는 것을 목표로 합니다.
 
-> 기존 팀 프로젝트 레거시 코드
-> https://github.com/your-id/gromi-legacy
+> **기존 팀 프로젝트 레거시 코드**
+> https://github.com/unib35/gromi-legacy
 
 ## Goals
 - 레거시 구조 개선 및 재설계
